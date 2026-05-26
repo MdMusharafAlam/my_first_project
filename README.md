@@ -1,1 +1,3 @@
-hello everyone how are you 
+#!/bin/bash
+echo "Hello Developer"
+
